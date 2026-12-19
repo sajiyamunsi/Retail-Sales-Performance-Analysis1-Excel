@@ -1,0 +1,33 @@
+Project Title: Retail Sales Performance Analysis & Interactive Excel Dashboard
+
+Objective: To analyze retail sales data and identify business performance, sales trends, profitable products and regional performance.
+
+Tools Used: Microsoft Excel, Formulas, SUMIF, COUNTIF, Pivot Tables, Pivot Charts, Slicers and Timeline.
+
+Key Performance Indicators (KPIs):
+- Total Revenue: ₹5,53,900
+- Total Profit: ₹1,44,300
+- Total Orders: 20
+- Total Quantity: 69
+- Average Order Value: ₹27,695
+- Average Profit: ₹7,215
+
+Business Analysis:
+- Category-wise Sales Analysis
+- Region-wise Sales Analysis
+- Product-wise Sales Analysis
+- Monthly Sales Trend
+- Payment Status Analysis
+
+Business Insights:
+1. Electronics category generated the highest revenue.
+2. North region recorded the highest sales.
+3. Laptop was the top-selling product by revenue.
+4. January recorded the highest monthly sales.
+5. 14 orders were Paid and 6 orders were Pending.
+
+Conclusion:
+
+This project demonstrates the use of Microsoft Excel for retail sales data analysis. Pivot Tables, Pivot Charts, Slicers and Timeline were used to create an interactive dashboard and identify important business insights.
+
+Project Status: Completed.
